@@ -2,7 +2,7 @@
 
 ## Overview
 Setting up a local development environment with Cursor, Claude Code, Codex, 
-and GitHub for the 100Hires onboarding task.
+and GitHub for the 100Hires Junior Growth Marketing Specialist role.
 
 ## Tools Installed
 - **Cursor** (latest) — AI-first code editor, used as primary IDE
